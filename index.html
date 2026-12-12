@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muditha Weerawardena  Professional Engineer | Personal Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #2d5a8a;
+            --accent-color: #d69e2e;
+            --text-dark: #2d3748;
+            --text-light: #718096;
+            --bg-light: #f7fafc;
+            --bg-white: #ffffff;
+            --border-color: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background: var(--bg-light);
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--bg-white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 0.65rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+            padding: 0.5rem 0.65rem;
+            border-radius: 0.375rem;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary-color);
+            background: var(--bg-light);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 72px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.875rem 2rem;
+            background: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid white;
+            margin-left: 1rem;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: var(--primary-color);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 1.125rem;
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image {
+            width: 100%;
+            max-width: 350px;
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 5rem;
+            font-weight: 700;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-content h3 {
+            font-size: 1.75rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .about-content p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .stats {
+            display: flex;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+
+        .stat-label {
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+
+        /* Personal journey section */
+        .journey-section{background:linear-gradient(180deg,#f7fafc 0%,#eef4fa 100%);max-width:none;padding:5rem 2rem}
+        .journey-inner{max-width:1100px;margin:0 auto}
+        .journey-intro{max-width:850px;margin:0 auto 2.5rem;text-align:center;color:var(--text-light);line-height:1.9;font-size:1.05rem}
+        .journey-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+        .journey-card{background:#fff;border:1px solid var(--border-color);border-radius:16px;padding:25px;box-shadow:var(--shadow)}
+        .journey-card h3{color:var(--primary-color);font-size:1.2rem;margin-bottom:10px}
+        .journey-card p{color:var(--text-light);line-height:1.8;margin:0 0 10px}
+        .journey-card ul{padding-left:20px;color:var(--text-light);line-height:1.85}
+        .journey-card li{margin-bottom:4px}
+        .journey-wide{grid-column:1/-1}
+        .journey-quote{margin:25px auto 0;padding:25px 30px;border-left:5px solid var(--accent-color);border-radius:0 14px 14px 0;background:#fff;color:var(--primary-color);font-size:1.12rem;line-height:1.8;box-shadow:var(--shadow)}
+        @media(max-width:700px){.journey-grid{grid-template-columns:1fr}.journey-wide{grid-column:auto}.journey-section{padding:4rem 1.2rem}}
+
+        /* Professional Memberships */
+        .memberships {
+            background: var(--bg-white);
+        }
+
+        .membership-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .membership-card {
+            background: var(--bg-light);
+            border: 2px solid var(--border-color);
+            border-radius: 1rem;
+            padding: 2.5rem;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+
+        .membership-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-color);
+        }
+
+        .org-logo {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.5rem;
+            margin: 0 auto 1.5rem;
+        }
+
+        .membership-card h3 {
+            font-size: 1.375rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .membership-card .org-name {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .membership-details {
+            text-align: left;
+            background: var(--bg-white);
+            padding: 1.25rem;
+            border-radius: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .membership-details p {
+            padding: 0.375rem 0;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+
+        .membership-details strong {
+            color: var(--primary-color);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        .org-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .org-link:hover {
+            color: var(--accent-color);
+        }
+
+        /* Photo Gallery */
+        .gallery-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.625rem 1.5rem;
+            border: 2px solid var(--border-color);
+            background: var(--bg-white);
+            border-radius: 2rem;
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--text-dark);
+            transition: all 0.3s;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 0.75rem;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+            aspect-ratio: 4/3;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .gallery-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            padding: 1.5rem 1rem 1rem;
+            color: white;
+            transform: translateY(60%);
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-overlay h4 {
+            font-size: 1.125rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .gallery-overlay p {
+            font-size: 0.875rem;
+            opacity: 0.9;
+        }
+
+        .gallery-category-tag {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--accent-color);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+
+        .lightbox-image {
+            width: 100%;
+            height: 100%;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 0.5rem;
+        }
+
+        .lightbox-caption {
+            text-align: center;
+            color: white;
+            padding: 1rem;
+            font-size: 1.125rem;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 3rem;
+            cursor: pointer;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.1);
+            border: none;
+            color: white;
+            font-size: 2rem;
+            padding: 1rem;
+            cursor: pointer;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+
+        .lightbox-nav:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .lightbox-prev {
+            left: 2rem;
+        }
+
+        .lightbox-next {
+            right: 2rem;
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--bg-white);
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .project-image {
+            height: 200px;
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        .project-content {
+            padding: 1.5rem;
+        }
+
+        .project-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.25rem;
+        }
+
+        .project-content p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .project-tags {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .project-tag {
+            background: var(--bg-light);
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact .section-subtitle {
+            color: rgba(255,255,255,0.8);
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+        }
+
+        .contact-form {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.875rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links a {
+            width: 44px;
+            height: 44px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--accent-color);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.25rem;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .about-image {
+                margin: 0 auto;
+            }
+
+            .stats {
+                justify-content: center;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+
+            .lightbox-nav {
+                width: 40px;
+                height: 40px;
+                font-size: 1.5rem;
+            }
+
+            .lightbox-prev {
+                left: 0.5rem;
+            }
+
+            .lightbox-next {
+                right: 0.5rem;
+            }
+        }
+
+        /* Blog, Buddhism and OMET Stories sections */
+        .hub-hero{position:relative;overflow:hidden;border-radius:22px;padding:clamp(28px,5vw,55px);color:#fff;background:linear-gradient(115deg,#123c61,#1769aa 52%,#7357c8);box-shadow:var(--shadow-lg);margin:0 auto 28px;max-width:1100px;text-align:left}
+        .hub-buddha-hero{background:linear-gradient(120deg,#254f45,#4d8064 55%,#b18b42)}
+        .hub-youtube-hero{background:linear-gradient(120deg,#311c38,#8d2341 60%,#e35d43)}
+        .hub-eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:800;color:#d8f1f5}
+        .hub-hero h2{font-size:clamp(2rem,5vw,3rem);line-height:1.12;margin:12px 0;color:#fff}
+        .hub-hero p{max-width:760px;color:#eef5fb;font-size:1.04rem;margin:10px 0}
+        .hub-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+        .hub-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:999px;padding:11px 19px;font-weight:800;border:1px solid transparent;cursor:pointer;background:#f28c28;color:#fff}
+        .hub-btn-light{background:#fff;color:#102a43}
+        .hub-btn-outline{border-color:#ffffffa8;color:#fff;background:#ffffff12}
+        .hub-btn-primary{background:linear-gradient(110deg,#1769aa,#7357c8);color:#fff}
+        .hub-btn-orange{background:linear-gradient(110deg,#ef8a25,#e65c55);color:#fff}
+        .hub-section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:32px auto 17px;max-width:1100px}
+        .hub-section-head h2{margin:0;font-size:clamp(1.45rem,3vw,2rem);color:var(--primary-color)}
+        .hub-section-head p{margin:4px 0 0;color:var(--text-light)}
+        .hub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:0 auto}
+        .hub-card{background:#fff;border:1px solid #e3eaf2;border-radius:17px;padding:22px;box-shadow:0 7px 24px rgba(16,42,67,.06)}
+        .hub-card h3{margin:10px 0 7px;color:#102a43}
+        .hub-card p{color:#63758a}
+        .hub-card-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.35rem;background:#e8f4ff}
+        .hub-gradient-strip{height:5px;border-radius:8px;background:linear-gradient(90deg,#1769aa,#18a6a6,#7357c8,#f28c28);margin-bottom:15px}
+        .hub-note{background:#fff8e9;border:1px solid #f3dfb7;padding:16px 18px;border-radius:14px;color:#73541c;max-width:1100px;margin:20px auto}
+        .hub-toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px auto;max-width:1100px}
+        .hub-toolbar input,.hub-toolbar select{font:inherit;border:1px solid #d8e2ec;border-radius:10px;padding:11px 13px;background:#fff;color:#203040}
+        .hub-toolbar input{min-width:220px;flex:1}
+        .hub-post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;max-width:1100px;margin:0 auto}
+        .hub-post-card{overflow:hidden;background:#fff;border:1px solid #e3eaf2;border-radius:15px}
+        .hub-post-card img{width:100%;height:175px;object-fit:cover;background:#e8eef5}
+        .hub-post-body{padding:17px}
+        .hub-post-meta{font-size:.78rem;color:#63758a}
+        .hub-post-body h3{font-size:1.08rem;margin:7px 0;color:#102a43}
+        .hub-post-body p{color:#63758a;font-size:.93rem}
+        .hub-post-body a{color:#1769aa;font-weight:800;text-decoration:none}
+        .hub-empty{padding:25px;border:1px dashed #b9c9d9;border-radius:14px;color:#63758a;text-align:center;grid-column:1/-1;background:#fff}
+        .hub-feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:22px}
+        .hub-feature{background:#ffffff17;border:1px solid #ffffff30;padding:15px;border-radius:14px;color:white}
+        .hub-feature strong{display:block}
+        .hub-feature span{font-size:.88rem;color:#e8eaf0}
+        .hub-channel-box{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#fff;border:1px solid #e3eaf2;border-radius:18px;padding:22px;margin:22px auto;max-width:1100px}
+        .hub-channel-box h3{margin:0;color:#102a43}
+        .hub-channel-box p{margin:4px 0;color:#63758a}
+        .hub-content-panel{background:#fff;border:1px solid #e3eaf2;border-radius:18px;padding:24px;box-shadow:var(--shadow);max-width:1100px;margin:0 auto}
+        .hub-small{font-size:.86rem;color:#63758a}
+        @media(max-width:800px){.hub-grid,.hub-post-grid{grid-template-columns:repeat(2,1fr)}.hub-feature-list{grid-template-columns:1fr}}
+        @media(max-width:560px){.hub-grid,.hub-post-grid{grid-template-columns:1fr}.hub-hero{padding:25px 20px}.hub-section-head{align-items:start;flex-direction:column}}
+
+    </style>
+<base target="_blank">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">Welcome<span>.</span></a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#journey">My Journey</a></li>
+                <li><a href="#memberships">Memberships</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#blog">My Blog</a></li>
+                <li><a href="#buddhism">Buddhism</a></li>
+                <li><a href="#youtube">OMET Stories</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Muditha Weerawardena</h1>
+            <div class="subtitle">B.Sc.Eng  ·  PG Dip (CPM).  M.Con.Eng(SL).   C.Eng.MIE(SL) </div>
+            <p>Chartered Civil Engineer with over 25 years of professional experience in civil engineering, covering hydropower development, building construction, road and bridge infrastructure, earth dams, landscape development, engineering surveying, and structural design. Experienced in project planning, construction supervision, quality assurance, and technical coordination of complex infrastructure projects. Corporate Member of the Institution of Engineers, Sri Lanka (IESL), and Council Member of the Association of Consulting Engineers, Sri Lanka (ACESL) for 2025–2026.</p>
+            <a href="#gallery" class="btn">View Gallery</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Dedicated to engineering excellence and professional development</p>
+        <div class="about-grid">
+            <div class="about-image">CE</div>
+            <div class="about-content">
+                <h3></h3>
+                <h4>My Profile</h4>
+                <p>I am a <strong>Chartered Civil Engineer with over 25 years of professional experience</strong> in a broad range of civil engineering disciplines, including hydropower development, building construction, road and bridge infrastructure, earth dams, landscape development, engineering surveying, and structural design. My professional experience encompasses project planning, construction supervision, quality assurance, engineering design, and technical coordination of complex infrastructure projects.</p>
+                <p>I have made significant contributions to major infrastructure developments in Sri Lanka, particularly the <strong>Colombo Port City Development</strong>, with extensive involvement in landscape development, construction supervision, quality assurance, and technical coordination of landscape infrastructure works.</p>
+                <p>As an active member of the engineering profession, I serve as a Council Member of the <strong>Association of Consulting Engineers, Sri Lanka (ACESL) for 2025–2026</strong> and hold Chartered membership in the <strong>Institution of Engineers, Sri Lanka (IESL)</strong>.</p>
+                <p>Beyond my professional pursuits, I have a keen interest in model railways, electronic design, hiking, and photography, particularly capturing the natural beauty of Sri Lanka.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Professional Bodies</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Journey -->
+    <section id="journey" class="journey-section">
+      <div class="journey-inner">
+        <h2 class="section-title">My Journey</h2>
+        <p class="section-subtitle">A life shaped by education, exploration, engineering and a desire to serve society</p>
+        <p class="journey-intro">
+          I was born in Kandy, Sri Lanka. My journey has taken me from the classrooms of Halloluwa and Dharmaraja College,
+          through university life and mountain exploration, to engineering projects in remote communities and major
+          infrastructure developments. Along the way, I have continued to explore ideas, learn new skills and look for
+          meaningful ways to contribute to society.
+        </p>
+
+        <div class="journey-grid">
+          <article class="journey-card">
+            <h3>🌱 Early Life and School Education</h3>
+            <p>I began my education at Halloluwa Primary School. After passing the Grade Five Scholarship Examination,
+            I continued my studies at <a href="https://www.dharmaraja.lk/" target="_blank" rel="noopener noreferrer">Dharmaraja College, Kandy</a>.</p>
+            <p>Scouting became an important part of my school life. I was honoured to become a President's Scout,
+            developing discipline, leadership, teamwork and a spirit of service.</p>
+          </article>
+
+          <article class="journey-card">
+            <h3>🏔️ Scouting and Himalayan Exploration</h3>
+            <p>In 1992, as a Scout, I participated in a Himalayan hiking expedition to the <a href="https://ntb.gov.np/en/annapurna-conservation-area" target="_blank" rel="noopener noreferrer">Annapurna region of Nepal</a> (Annapurna Base Camp area).
+            The experience gave me an enduring appreciation of mountains, nature, perseverance and the value of
+            working together in challenging conditions.</p>
+          </article>
+
+          <article class="journey-card">
+            <h3>🎓 University Life – University of Peradeniya</h3>
+            <p>I pursued my undergraduate studies at the <a href="https://www.pdn.ac.lk/" target="_blank" rel="noopener noreferrer">Faculty of Engineering,University of Peradeniya</a>. Beyond academic work, I joined
+            the University Exploration Club and took part in many mountain climbs and exploration activities
+            across Sri Lanka.</p>
+            <p>These experiences broadened my understanding of the country's landscapes, natural environment and
+            communities, while teaching me to approach challenges with curiosity and determination.</p>
+          </article>
+
+          <article class="journey-card">
+            <h3>🛠️ Engineering in Rural and Remote Sri Lanka</h3>
+            <p>My professional career as a Civil Engineer has included work in remote areas, where infrastructure
+            development can make a direct difference to everyday life. My experience has covered road construction,
+            rural development, hydropower, irrigation, buildings and bridge works.</p>
+            <ul>
+              <li>Dambulla–Bakamuna–Kalagahawela Road Road (32km) construction.</li>
+              <li>Mini-hydropower project (3.7 Mw) at Kalawana.</li>
+              <li>Irrigation and rural construction projects in remote areas of Uva.</li>
+<li>The Construction of Bus Stand-Wellawaya/ Ettapitiya -.</li>
+<li>The Construction of Irrigation Cannel-Diyabeduma,Attanagalla.</li>
+              <li>Provincial Road Construction (250km) and Clinical centres in Anuradhapura.</li>
+              <li>Post-war construction and development projects in Mullaitivu and Kilinochchi.</li>
+              <li>Development of a theatre and labour ward at Monaragala Hospital.</li>
+              <li>Engineering Surveying works.</li>
+            </ul>
+          </article>
+
+          <article class="journey-card">
+            <h3>🌉 Dams, Bridges and Special Infrastructure</h3>
+            <p>My work has also involved challenging civil engineering assignments, including earth dam construction
+            in the Monaragala District during the conflict period, an earth dam for animal use at Lunugamvehera,
+            tourist viewing and accommodation facilities within Wilpattu National Park, and the Ekkiriya Bridge
+            , Madolsima,Passara in Badulla.</p>
+          </article>
+
+          <article class="journey-card">
+            <h3>⚡ Major Engineering and Consultancy Projects</h3>
+            <p>Over the years, I have gained experience through major engineering and consultancy assignments,
+            including the 300 MW Kerawalapitiya Combined Cycle Power Project and the <a href="https://en.wikipedia.org/wiki/Uma_Oya_Hydropower_Complex" target="_blank" rel="noopener noreferrer">Uma Oya Multipurpose Development Project</a>.
+            These projects strengthened my exposure to multidisciplinary engineering, technical coordination
+            and complex project environments.Uma Oya Multipurpose Development Project – A Remarkable Engineering Achievement
+
+One of Sri Lanka's most challenging engineering projects, overcoming complex geological conditions, difficult underground tunnelling, groundwater inflows, and mountainous terrain. Beyond the engineering challenges, it also faced serious human and environmental concerns, particularly groundwater depletion, damage to houses, and difficulties faced by communities due to water shortages.
+
+A remarkable engineering achievement, reminding us that successful development must balance engineering excellence with human well-being and environmental protection.</p>
+          </article>
+
+          <article class="journey-card journey-wide">
+            <h3>🌿 Landscape Engineering – Colombo Port City</h3>
+            <p>My current professional work is in landscape engineering associated with the <a href="https://www.portcitycolombo.lk/" target="_blank" rel="noopener noreferrer">Colombo Port City Development Project</a>. This field brings together civil engineering, construction, landscape development,
+            quality assurance and coordination among multiple disciplines. It is an opportunity to apply the
+            knowledge and practical experience gained throughout my career to a major urban development.</p>
+          </article>
+
+          <article class="journey-card">
+            <h3>📷 Creativity, Technology and Lifelong Learning</h3>
+            <p>Outside engineering, I enjoy travelling, photography, exploring nature, and discovering the cultures
+            and landscapes of the world. I am interested in designing electronic circuits, mechanical creations,
+            practical inventions and new technologies.</p>
+            <p>I also enjoy classic films, novels, poetry, documentaries, writing and studying international
+            politics and world affairs. Recently, I started creating and publishing short stories through my
+            YouTube channel, OMET Stories.</p>
+          </article>
+
+          <article class="journey-card">
+            <h3>🪷 Buddhism and Personal Reflection</h3>
+            <p>The study and practice of Buddhism are important parts of my personal journey. I continue to explore
+            the Buddha's teachings and reflect on wisdom, compassion and the path towards Nibbana. I believe that
+            personal growth should include not only professional achievement, but also kindness, understanding
+            and responsibility towards others.</p>
+          </article>
+
+          <article class="journey-card journey-wide">
+            <h3>🤝 My Vision – Giving Back to Society</h3>
+            <p>I recognise that the education I received was made possible through Sri Lanka's public education
+            system and the contribution of public funds. I value this opportunity and believe that knowledge
+            should be shared and used for the benefit of society, not only for personal advancement.</p>
+            <p>One of my aspirations is to contribute to the Sri Lankan community by sharing my engineering
+            knowledge, professional experience and creative ideas to help improve people's lives. I believe
+            that education, practical innovation, responsible engineering and service to others can help build
+            a better future.</p>
+          </article>
+        </div>
+
+        <blockquote class="journey-quote">
+          “My journey continues — learning from the past, exploring the present, creating for the future,
+          and seeking meaningful ways to contribute to society.”
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Professional Memberships -->
+    <section class="memberships" id="memberships">
+        <h2 class="section-title">Professional Memberships</h2>
+        <p class="section-subtitle">Active member of leading professional engineering institutions</p>
+        <div class="membership-cards">
+            <div class="membership-card">
+                <div class="org-logo">IESL</div>
+                <h3>Institution of Engineers, Sri Lanka</h3>
+                <p class="org-name">Chartered Engineer – Member No. M-5829</p>
+                <div class="membership-details">
+                    <p><strong>Membership:</strong> Chartered Engineer</p>
+                    <p><strong>Member Number:</strong> M-5829</p>
+                    <p><strong>Status:</strong> Active Member</p>
+                </div>
+                <a href="https://iesl.lk/" target="_blank" rel="noopener noreferrer" class="org-link">
+                    Visit Official Website →
+                </a>
+            </div>
+            <div class="membership-card">
+                <div class="org-logo">ACESL</div>
+                <h3>Association of Consulting Engineers, Sri Lanka</h3>
+                <p class="org-name">Member No. MP 160 · Council Member 2025–2026</p>
+                <div class="membership-details">
+                    <p><strong>Membership:</strong> MP 160</p>
+                    <p><strong>Position:</strong> Council Member</p>
+                    <p><strong>Term:</strong> 2025–2026</p>
+                    <span class="badge">Current Council Member</span>
+                </div>
+                <a href="https://acesl.lk/" target="_blank" rel="noopener noreferrer" class="org-link">
+                    Visit Official Website →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery">
+        <h2 class="section-title">Photo Gallery</h2>
+        <p class="section-subtitle">Professional life, projects, events and personal experiences</p>
+
+        <div class="gallery-filters">
+            <button class="filter-btn active" onclick="filterGallery('all')">All</button>
+            <button class="filter-btn" onclick="filterGallery('professional')">Professional</button>
+            <button class="filter-btn" onclick="filterGallery('projects')">Engineering Projects</button>
+            <button class="filter-btn" onclick="filterGallery('events')">IESL-ACESL</button>
+            <button class="filter-btn" onclick="filterGallery('travel')">Travel & Nature</button>
+            <button class="filter-btn" onclick="filterGallery('hobbies')">Hobbies & Tech</button>
+            <button class="filter-btn" onclick="filterGallery('personal')">Personal</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <div class="gallery-item" data-category="projects" onclick="openLightbox(0)">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">PC</div>
+                <span class="gallery-category-tag">Projects</span>
+                <div class="gallery-overlay">
+                    <h4>Colombo Port City</h4>
+                    <p>Infrastructure and Landscape work</p>
+                </div>
+            </div>
+                        <div class="gallery-item" data-category="travel" onclick="openLightbox(1)">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">SL</div>
+                <span class="gallery-category-tag">Travel</span>
+                <div class="gallery-overlay">
+                    <h4>Nature of Sri Lanka</h4>
+                    <p>Villages, hiking and natural landscapes</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="hobbies" onclick="openLightbox(2)">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">PP</div>
+                <span class="gallery-category-tag">Hobbies</span>
+                <div class="gallery-overlay">
+                    <h4>Past Projects</h4>
+                    <p>My involvement in past projects</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="personal" onclick="openLightbox(3)">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">BP</div>
+                <span class="gallery-category-tag">Personal</span>
+                <div class="gallery-overlay">
+                    <h4>Blueprints for Success</h4>
+                    <p>Professional and personal milestones</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="events" onclick="openLightbox(4)">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">ACESL</div>
+                <span class="gallery-category-tag">Events</span>
+                <div class="gallery-overlay">
+                    <h4>ACESL   </h4>
+                    <p>Professional activities and seminars</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="professional" onclick="openLightbox(5)">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: #333;">PP</div>
+                <span class="gallery-category-tag">Professional</span>
+                <div class="gallery-overlay">
+                    <h4>Professional Portraits</h4>
+                    <p>Official portraits and headshots</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="projects" onclick="openLightbox(6)">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); color: #333;">EP</div>
+                <span class="gallery-category-tag">Projects</span>
+                <div class="gallery-overlay">
+                    <h4>Engineering Projects</h4>
+                    <p>Infrastructure and development work</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="travel" onclick="openLightbox(7)">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); color: #333;">TH</div>
+                <span class="gallery-category-tag">Travel</span>
+                <div class="gallery-overlay">
+                    <h4>Travel & Hiking</h4>
+                    <p>Adventures across Sri Lanka</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="hobbies" onclick="openLightbox(8)">
+                <div class="gallery-image" style="background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%); color: #333;">ED</div>
+                <span class="gallery-category-tag">Hobbies</span>
+                <div class="gallery-overlay">
+                    <h4>Electronic Design</h4>
+                    <p>DIY projects and electronics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My works </h2>
+        <p class="section-subtitle">List of works</p>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">PCC</div>
+                <div class="project-content">
+                    <h3>Colombo Port City</h3>
+                    <p>Landscape works and infrastructure construction.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Infrastructure works</span>
+                        <span class="project-tag">Landscape </span>
+                        <span class="project-tag">Infrastructure</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">PHOTO</div>
+                <div class="project-content">
+                    <h3>Professional Photography</h3>
+                    <p>A collection of professional photography and visual documentation.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Photography</span>
+                        <span class="project-tag">Professional</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">IDEA MECHANIX</div>
+                <div class="project-content">
+                    <h3>	Practical engineering ideas</h3>
+                    <p>Design and development of a Digital Command Control system for model railways using Arduino microcontrollers and custom electronics.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Electronics</span>
+                        <span class="project-tag">Arduino</span>
+                        <span class="project-tag">Model Railways</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">J</div>
+                <div class="project-content">
+                    <h3>Jothishaya</h3>
+                    <p>Personal interest in astrology and the traditional study of Jyotishaya.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Astrology</span>
+                        <span class="project-tag">Personal Interest</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page" id="blog">
+      <div class="hub-hero">
+        <div class="hub-eyebrow">Ideas · Experience · Discussion</div>
+        <h2>My Blog</h2>
+        <p>Articles and reflections on engineering, society, technology, travel and life. Read, share and contribute your comments on Blogger.</p>
+        <div class="hub-buttons"><a class="hub-btn hub-btn-light" id="bloggerVisit" href="#" target="_blank" rel="noopener">Open Blog</a><a class="hub-btn hub-btn-outline" id="bloggerWrite" href="#" target="_blank" rel="noopener">Write an Article</a></div>
+      </div>
+      <div class="hub-section-head"><div><h2>Latest articles</h2><p>Posts are loaded from your public Blogger feed after you configure the blog address.</p></div></div>
+      <div class="hub-toolbar">
+        <input id="blogSearch" type="search" placeholder="Search articles…" aria-label="Search articles">
+        <select id="blogLabel" aria-label="Filter blog articles"><option value="">All topics</option><option>Engineering</option><option>Society</option><option>Technology</option><option>Travel</option></select>
+      </div>
+      <div class="hub-post-grid" id="blogPosts"><div class="hub-empty">Set your Blogger address in the configuration section at the bottom of this file to display your posts here.</div></div>
+      <p class="hub-small" style="margin-top:14px">Comments are handled on the original Blogger article page. Enable comments and comment moderation in Blogger settings.</p>
+    </section>
+
+    <section class="page" id="buddhism">
+      <div class="hub-hero hub-buddha-hero">
+        <div class="hub-eyebrow">Dhamma · Wisdom · Reflection</div>
+        <h2>Buddhism</h2>
+        <p>A dedicated space for exploring the Buddha's teachings, Buddhist philosophy, Sutta discussions and the relevance of Dhamma to modern life.</p>
+        <div class="hub-buttons"><a class="hub-btn hub-btn-light" id="buddhismRead" href="#" target="_blank" rel="noopener">Read Buddhist Articles</a><a class="hub-btn hub-btn-outline" href="https://www.tripitaka.online/sutta/175" target="_blank" rel="noopener">Read a Sutta on Tripitaka</a><a class="hub-btn hub-btn-outline" id="buddhismWrite" href="#" target="_blank" rel="noopener">Publish an Article</a></div>
+        <div class="hub-feature-list">
+          <div class="hub-feature"><strong>🪷 Buddha's Teachings</strong><span>Core teachings and principles</span></div>
+          <div class="hub-feature"><strong>📜 Sutta Discussions</strong><span>Study, interpretation and dialogue</span></div>
+          <div class="hub-feature"><strong>🧘 Meditation</strong><span>Mindfulness and practice</span></div>
+        </div>
+      </div>
+      <div class="hub-section-head"><div><h2>Explore the Dhamma</h2><p>Publish in Sinhala or English using the dedicated Blogger label configured below.</p></div></div>
+      <div class="hub-grid">
+        <article class="hub-card"><div class="hub-card-icon">📖</div><h3>Buddhist Philosophy</h3><p>Thoughtful exploration of Buddhist ideas and principles.</p></article>
+        <article class="hub-card"><div class="hub-card-icon">🏛️</div><h3>Buddhist History</h3><p>Historical perspectives, traditions and heritage.</p></article>
+        <article class="hub-card"><div class="hub-card-icon">🌱</div><h3>Dhamma & Society</h3><p>Reflections on ethics, society and contemporary life.</p></article>
+      </div>
+      <div class="hub-section-head"><div><h2>Recent Buddhism articles</h2><p>Articles with the configured Buddhism Blogger label.</p></div></div>
+      <div class="hub-post-grid" id="buddhismPosts"><div class="hub-empty">Configure Blogger to display your Buddhism articles.</div></div>
+    </section>
+
+    <section class="page" id="youtube">
+      <div class="hub-hero hub-youtube-hero">
+        <div class="hub-eyebrow">Stories · Culture · Creativity</div>
+        <h2>OMET Stories</h2>
+        <p>Explore my YouTube channel featuring stories, creative content and short videos.</p>
+        <div class="hub-buttons"><a class="hub-btn hub-btn-light" href="https://www.youtube.com/@OmetStories" target="_blank" rel="noopener">▶ Visit YouTube Channel</a><a class="hub-btn hub-btn-outline" href="https://www.youtube.com/@OmetStories?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div>
+      </div>
+      <div class="hub-channel-box">
+        <div><h3>OMET Stories – YouTube</h3><p>Follow the channel for new videos and Shorts.</p><a href="https://www.youtube.com/@OmetStories" target="_blank" rel="noopener">youtube.com/@OmetStories</a></div>
+        <a class="hub-btn hub-btn-orange" href="https://www.youtube.com/@OmetStories?sub_confirmation=1" target="_blank" rel="noopener">Subscribe to the channel</a>
+      </div>
+      <div class="hub-section-head"><div><h2>Watch on YouTube</h2><p>Open the channel to see the latest uploads. No video IDs have been assumed or invented.</p></div></div>
+      <div class="hub-content-panel">
+        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+          <div style="font-size:2.7rem">▶️</div>
+          <div style="flex:1;min-width:200px"><strong>Explore videos and Shorts</strong><p class="hub-small">Use the channel link to view current uploads, playlists and Shorts.</p></div>
+          <a class="hub-btn hub-btn-primary" href="https://www.youtube.com/@OmetStories/videos" target="_blank" rel="noopener">View Videos</a>
+          <a class="hub-btn hub-btn-primary" href="https://www.youtube.com/@OmetStories/shorts" target="_blank" rel="noopener">View Shorts</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">Interested in collaboration or consultation? Let's connect.</p>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <h4>Email</h4>
+                    <p><a href="mailto:mudithaeng@gmail.com" style="color: inherit; text-decoration: none;">mudithaeng@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <h4>Location</h4>
+                    <p>Colombo, Sri Lanka</p>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm" onsubmit="sendContactMessage(event)">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Open Email to Send</button>
+                <p style="margin-top:12px;color:rgba(255,255,255,.85);font-size:.85rem;text-align:center;">Your email app will open with the message ready. Please press Send in your email app.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" title="LinkedIn">in</a>
+                <a href="#" title="Email">@</a>
+                <a href="https://iesl.lk/" target="_blank" title="IESL">IE</a>
+                <a href="https://acesl.lk/" target="_blank" title="ACESL">AC</a>
+            </div>
+            <p>&copy; 2026 Muditha Weerawardena. All rights reserved. </p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <button class="lightbox-nav lightbox-prev" onclick="changeImage(-1)">‹</button>
+        <button class="lightbox-nav lightbox-next" onclick="changeImage(1)">›</button>
+        <div class="lightbox-content">
+            <div class="lightbox-image" id="lightboxImage"></div>
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <script>
+        // Gallery data
+        const galleryData = [
+            { title: "Colombo Port City", desc: "Infrastructure & Landscape works", color: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)", text: "PC" },
+            { title: "Nature of Sri Lanka", desc: "Villages, hiking and natural landscapes", color: "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)", text: "SL" },
+            { title: "Past Projects", desc: "My involvement in past projects", color: "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)", text: "PP" },
+            { title: "Blueprints for Success", desc: "Professional and personal milestones", color: "linear-gradient(135deg, #fa709a 0%, #fee140 100%)", text: "BP" },
+            { title: "ACESL Conferences", desc: "Professional activities and seminars", color: "linear-gradient(135deg, #30cfd0 0%, #330867 100%)", text: "ACESL" },
+            { title: "Professional Portraits", desc: "Official portraits and headshots", color: "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)", text: "PP" },
+            { title: "Engineering Projects", desc: "Infrastructure and development work", color: "linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%)", text: "EP" },
+            { title: "Travel & Hiking", desc: "Adventures across Sri Lanka", color: "linear-gradient(135deg, #f6d365 0%, #fda085 100%)", text: "TH" },
+            { title: "Electronic Design", desc: "DIY projects and electronics", color: "linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)", text: "ED" }
+        ];
+
+        let currentImageIndex = 0;
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        }
+
+        // Gallery filter
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            items.forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Lightbox functions
+        function openLightbox(index) {
+            currentImageIndex = index;
+            updateLightbox();
+            document.getElementById('lightbox').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function changeImage(direction) {
+            currentImageIndex += direction;
+            if (currentImageIndex < 0) currentImageIndex = galleryData.length - 1;
+            if (currentImageIndex >= galleryData.length) currentImageIndex = 0;
+            updateLightbox();
+        }
+
+        function updateLightbox() {
+            const data = galleryData[currentImageIndex];
+            const img = document.getElementById('lightboxImage');
+            img.style.background = data.color;
+            img.style.display = 'flex';
+            img.style.alignItems = 'center';
+            img.style.justifyContent = 'center';
+            img.style.fontSize = '5rem';
+            img.style.fontWeight = '700';
+            img.style.color = data.text === 'PP' || data.text === 'EP' || data.text === 'TH' || data.text === 'ED' ? '#333' : '#fff';
+            img.textContent = data.text;
+            document.getElementById('lightboxCaption').textContent = data.title + ' — ' + data.desc;
+        }
+
+        // Close lightbox on background click
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) closeLightbox();
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (!document.getElementById('lightbox').classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') changeImage(-1);
+            if (e.key === 'ArrowRight') changeImage(1);
+        });
+
+        // Simple contact form: prepares an email in the visitor's own email app.
+        // This avoids third-party form services and redirects. The visitor must press Send.
+        function sendContactMessage(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !email || !subject || !message) {
+                alert('Please complete all fields before sending your message.');
+                return;
+            }
+
+            const body = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
+            const mailtoLink = `mailto:mudithaeng@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.location.href = mailtoLink;
+        }
+
+
+        // Blogger integration for My Blog and Buddhism.
+        const BLOGGER_PUBLIC_URL = ""; // Add your public blog URL (for example, https://yourblog.blogspot.com)
+        const BLOGGER_EDIT_URL = "https://www.blogger.com/blog/post/edit/8263955748716332641/5204301103679940341";
+        const BLOGGER_DASHBOARD_URL = "https://www.blogger.com/blog/posts/8263955748716332641";
+        const BUDDHISM_LABEL = "Buddhism";
+        const BLOG_POSTS_LIMIT = 12;
+        let blogEntries = [];
+
+        function blogCleanText(html) {
+            const el = document.createElement("div");
+            el.innerHTML = html || "";
+            return (el.textContent || el.innerText || "").trim();
+        }
+        function blogImage(entry) {
+            const content = entry.content?.$t || entry.summary?.$t || "";
+            return content.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1] || "";
+        }
+        function blogLabels(entry) { return (entry.category || []).map(c => c.term || ""); }
+        function blogEntryUrl(entry) {
+            return (entry.link || []).find(l => l.rel === "alternate")?.href || BLOGGER_PUBLIC_URL || BLOGGER_DASHBOARD_URL;
+        }
+        function renderBlogPosts(target, entries) {
+            target.innerHTML = "";
+            if (!entries.length) {
+                target.innerHTML = '<div class="hub-empty">No articles found. Publish posts in Blogger and check the public blog URL and labels.</div>';
+                return;
+            }
+            entries.forEach(entry => {
+                const title = blogCleanText(entry.title?.$t || "Untitled article");
+                const summary = blogCleanText(entry.summary?.$t || entry.content?.$t || "").slice(0,180);
+                const date = entry.published?.$t ? new Date(entry.published.$t).toLocaleDateString() : "";
+                const img = blogImage(entry);
+                const card = document.createElement("article");
+                card.className = "hub-post-card";
+                card.innerHTML = `${img ? `<img loading="lazy" src="${img.replace(/"/g,"&quot;")}" alt="">` : '<div style="height:175px;background:linear-gradient(120deg,#d8edfa,#e8ddfb);display:grid;place-items:center;font-size:2rem">✍️</div>'}
+                  <div class="hub-post-body"><div class="hub-post-meta">${date}</div><h3></h3><p></p><a target="_blank" rel="noopener">Read article & comment →</a></div>`;
+                card.querySelector("h3").textContent = title;
+                card.querySelector("p").textContent = summary + (summary.length >= 180 ? "…" : "");
+                card.querySelector("a").href = blogEntryUrl(entry);
+                target.appendChild(card);
+            });
+        }
+        function loadBlogPosts(forBuddhism) {
+            const target = document.getElementById(forBuddhism ? "buddhismPosts" : "blogPosts");
+            if (!BLOGGER_PUBLIC_URL.trim()) {
+                target.innerHTML = '<div class="hub-empty">Your Blogger public address has not yet been added. You can still open your Blogger dashboard using the button above. Add the public blog URL in BLOGGER_PUBLIC_URL in this file to show articles here.</div>';
+                return;
+            }
+            const base = BLOGGER_PUBLIC_URL.trim().replace(/\/$/,"");
+            const feed = base + (forBuddhism ? "/feeds/posts/default/-/" + encodeURIComponent(BUDDHISM_LABEL) : "/feeds/posts/default")
+                + "?alt=json&max-results=" + BLOG_POSTS_LIMIT;
+            target.innerHTML = '<div class="hub-empty">Loading articles from Blogger…</div>';
+            fetch(feed).then(r => { if (!r.ok) throw new Error("Blogger feed unavailable"); return r.json(); })
+                .then(data => {
+                    const entries = data.feed?.entry || [];
+                    blogEntries = entries;
+                    renderBlogPosts(target, entries);
+                })
+                .catch(() => { target.innerHTML = '<div class="hub-empty">Could not load Blogger articles. Confirm that the blog is public and its feed is enabled.</div>'; });
+        }
+        document.getElementById("bloggerVisit").href = BLOGGER_DASHBOARD_URL;
+        document.getElementById("bloggerWrite").href = BLOGGER_EDIT_URL;
+        document.getElementById("buddhismWrite").href = BLOGGER_EDIT_URL;
+        document.getElementById("buddhismRead").href = "https://www.tripitaka.online/sutta/175";
+        document.getElementById("bloggerVisit").textContent = "Open Blogger Dashboard";
+        document.getElementById("bloggerWrite").textContent = "Create / Edit a Blog Post";
+        document.getElementById("buddhismRead").textContent = "Read a Sutta on Tripitaka";
+        document.getElementById("buddhismWrite").textContent = "Publish an Article";
+
+        document.getElementById("blogSearch").addEventListener("input", e => {
+            const q = e.target.value.toLowerCase();
+            renderBlogPosts(document.getElementById("blogPosts"), blogEntries.filter(x =>
+                blogCleanText(x.title?.$t).toLowerCase().includes(q) ||
+                blogCleanText(x.summary?.$t || x.content?.$t).toLowerCase().includes(q)));
+        });
+        document.getElementById("blogLabel").addEventListener("change", e => {
+            const label = e.target.value;
+            renderBlogPosts(document.getElementById("blogPosts"), blogEntries.filter(x =>
+                !label || blogLabels(x).some(l => l.toLowerCase() === label.toLowerCase())));
+        });
+        if (location.hash === "#blog") loadBlogPosts(false);
+        if (location.hash === "#buddhism") loadBlogPosts(true);
+
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Active nav on scroll
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-links a');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
